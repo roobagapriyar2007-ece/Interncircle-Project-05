@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Mini E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ShopEase</h1>
+        <div class="cart-icon">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to ShopEase</h2>
+        <p>Discover amazing products at great prices!</p>
+    </section>
+
+    <main>
+        <section class="products-section">
+            <h2>Our Products</h2>
+            <div id="product-list" class="product-grid"></div>
+        </section>
+
+        <section class="cart-section">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+
+            <div class="cart-summary">
+                <p>Subtotal: <span id="subtotal">₹0</span></p>
+                <p>Delivery: <span id="delivery">₹0</span></p>
+                <h3>Total: <span id="total">₹0</span></h3>
+                <button id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="checkout-dialog">
+        <h2>Order Summary</h2>
+        <div id="checkout-details"></div>
+        <p><strong>Demo Checkout – No Payment Required</strong></p>
+        <button id="close-dialog">Close</button>
+    </dialog>
+
+    <footer>
+        <p>© 2026 ShopEase | Mini E-Commerce Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
